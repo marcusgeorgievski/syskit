@@ -1,14 +1,11 @@
 manual:
   - screen-studio
   - Docker (Rosetta needed)
-  - word, excel, powerpoint
-  - raycast [c=clipboard, s=settings, g=ghostty, ch=chrome, v=vscode]
+  - word, excel, powerpoint ???s
+  - raycast [c=clipboard, s=snippets, ss=settings, cmd+g=ghostty, ch=chrome, v=vscode]
   - wispr flow
-  - Cursor?
-  - UTM
 
 others:
   - node/npm (via fnm), pnpm (via node corepack)
-  - parallels
   - RE4
   - Cisco client (guelph)

@@ -7,6 +7,9 @@ alias dd='cd ~/Library/CloudStorage/Dropbox'
 alias h='cd ~'
 alias up='cd ..'
 
+alias c='code .'
+alias t='tmux'
+
 # npm
 alias dev='npm run dev'
 alias build='npm run build'
