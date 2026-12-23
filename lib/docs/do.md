@@ -1,62 +1,37 @@
 # MacBook Setup
 
-## Settings
+## 1. Before the script
 
-- Change device name
-- Hide/Show meny bar items
-- Dock hide and size
-- Night shift
+- Sign in to iCloud / App Store (so `mas` apps in the Brewfile install)
+- Clone and run:
+
+```sh
+git clone https://github.com/marcusgeorgievski/syskit.git ~/syskit
+~/syskit/install.sh   # do other things while it runs
+~/syskit/macos.sh
+```
+
+## 2. After the script
+
+- Open a new terminal
+- `gh auth login` (SSH). See `github-ssh.md`
+- Open OrbStack once (sets up `docker`)
+- tmux: `Ctrl-Space` then `I` to install plugins
+- Sign in: Chrome, Bitwarden, Dropbox, VS Code (Settings Sync), Raycast, JetBrains Toolbox
+- Import `lib/blobs/Me.terminal` profile (if using Terminal.app)
+- Manual apps: see `applications.yaml`
+
+## 3. Settings not covered by `macos.sh`
+
+- Device name
+- Menu bar items
+- Night Shift
 - Wallpaper
 - Add left fingerprint
-- Trackpad and scrolling
-
-## GitHub
-
-- Sign into GitHub on Safari
-- Follow `syskit/lib/docs/github-ssh.md` SSH setup
-
-```sh
-git clone https://github.com/marcusgeorgievski/syskit.git ~
-```
-
-## Syskit
-
-- Cloned to `~`
-- Installed Developer Tools after being prompted, waited
-- Install homebrew manually
-- Run `brew bundle install` - do other things concurrently
-- Stowed dotfiles
-
-```sh
-# Install packages in Brewfile
-cd lib/scripts
-brew bundle install
-```
-
-```sh
-# Stow dotfiles
-cd ~/syskit
-stow -t ~ dotfiles
-
-# Reference
-stow -t ~ -R dotfiles  # Restow (update)
-stow -t ~ -D dotfiles  # Unstow (remove symlynks)
-```
-
-## More
-
-- Sign into Chrome, Bitwarden
-- Installed dropbox
-- Import `Me.terminal` profile
-- Oh-my-zsh install
-- Sign into VS Code
-- Installed fonts from `syskit/lib/blobs`
-- Fix stow issues
-- Modify Finder settings
-- Desktop widgets
-- Setup other mac accounts (work, school)
-- Stock and weather desktop widget
+- Desktop widgets (stocks, weather)
+- Other Mac accounts (work, school)
 
 ## Raycast
 
-- Alias for clipboard history and AI
+- Aliases: c=clipboard, s=snippets, ss=settings, cmd+g=ghostty, ch=chrome, v=vscode
+- AI

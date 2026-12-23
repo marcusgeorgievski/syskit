@@ -1,5 +1,24 @@
 # GitHub SSH
 
+## Quick way (gh CLI, installed by the Brewfile)
+
+```sh
+gh auth login   # GitHub.com → SSH → "Generate a new SSH key" → login with browser
+ssh -T git@github.com   # verify
+```
+
+`gh` creates the key, uploads it to GitHub, and sets up git auth. The manual steps below are only a fallback.
+
+To switch this repo from HTTPS to SSH after cloning:
+
+```sh
+git -C ~/syskit remote set-url origin git@github.com:marcusgeorgievski/syskit.git
+```
+
+---
+
+## Manual way
+
 1. Generate a new SSH key and add it to the ssh-agent
 2. Add a new SSH key to your GitHub account
 

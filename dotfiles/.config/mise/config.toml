@@ -1,0 +1,21 @@
+# mise global config -> ~/.config/mise/config.toml (via stow)
+#
+# This is the ONE place language versions are set. Activated in zsh/tools.zsh.
+#
+#   mise install            install everything below
+#   mise ls                 what's installed / active
+#   mise use node@22        pin a version for the current project (writes mise.toml)
+#   mise use -g node@24     change the global version (edits this file)
+#   mise upgrade            update to latest matching versions
+#
+# Projects can override with their own mise.toml or .nvmrc / .python-version.
+
+[tools]
+node = "lts"      # includes npm
+pnpm = "latest"
+python = "3.13"   # use `uv` for venvs & packages, not pip
+go = "latest"
+rust = "stable"   # mise installs it via rustup (~/.rustup, ~/.cargo)
+
+[settings]
+idiomatic_version_file_enable_tools = ["node", "python"]  # respect .nvmrc / .python-version

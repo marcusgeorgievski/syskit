@@ -1,11 +1,5 @@
+# Apps NOT installed by the Brewfile (no Homebrew cask / App Store entry)
 manual:
-  - screen-studio
-  - Docker (Rosetta needed)
-  - word, excel, powerpoint ???s
-  - raycast [c=clipboard, s=snippets, ss=settings, cmd+g=ghostty, ch=chrome, v=vscode]
-  - wispr flow
-
-others:
-  - node/npm (via fnm), pnpm (via node corepack)
-  - RE4
-  - Cisco client (guelph)
+  - Cisco Secure Client (Guelph VPN)
+  - Respondus LockDown Browser
+  - Project Reclaimer
